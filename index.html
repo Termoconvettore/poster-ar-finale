@@ -43,8 +43,6 @@
     <script>
         document.addEventListener("DOMContentLoaded", function() {
             const scene = document.querySelector('a-scene');
-            
-            // Attende che l'elemento MindAR sia pronto
             scene.addEventListener('mindar-initialized', function() {
                 // Avvia la scena AR
                 scene.start(); 
